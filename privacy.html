@@ -13,21 +13,24 @@
   <div class="card">
     <div class="logo"><div class="disc"></div><div class="ring"></div><span class="wordmark">tandem</span></div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 14 July 2026</p>
+    <p class="updated">Last updated: 16 July 2026</p>
 
     <p>tandem helps university students find study groups, assignment teams, and classmates in their courses. This policy explains what we collect, why, and the control you have over it.</p>
 
     <h2>What we collect</h2>
     <ul>
-      <li><strong>University email address</strong> — to verify you're a current student and match you to your university. We send a one-time login code; we never see or store a password in plain text.</li>
-      <li><strong>Display name</strong> — the name you choose, shown on your posts and in group chats.</li>
+      <li><strong>University email address</strong> — to verify you're a current student and match you to your university. Signup and password resets use a one-time emailed code.</li>
+      <li><strong>Password</strong> — stored only as a secure hash by our database provider; we never see or store it in plain text. You can also enable two-factor authentication.</li>
+      <li><strong>Display name</strong> — the name you choose, shown on your posts and in chats.</li>
       <li><strong>Your classes</strong> — the courses you select, used to show you relevant posts.</li>
-      <li><strong>Content you create</strong> — posts and group chat messages.</li>
+      <li><strong>Content you create</strong> — posts, group chat messages, and direct messages.</li>
+      <li><strong>Friends</strong> — the friend requests you send and accept, used to enable direct messages and private friend groups.</li>
+      <li><strong>Crash reports</strong> — if the app crashes, technical details about the crash (device model, OS version, and what the app was doing) are sent to Sentry so we can fix it. Crash reports don't include your messages or posts.</li>
     </ul>
     <p>We do <strong>not</strong> collect your location, contacts, photos, or advertising identifiers, and the app contains no third-party analytics or ad tracking.</p>
 
     <h2>Where it's stored</h2>
-    <p>Data is stored with <a href="https://supabase.com">Supabase</a> on servers in Sydney, Australia. Access is protected by row-level security: group chat messages are only readable by members of that group, and your data is only visible to verified students at your own university. If you enable notifications, new-message alerts are delivered through Expo's and Apple's push notification services.</p>
+    <p>Data is stored with <a href="https://supabase.com">Supabase</a> on servers in Sydney, Australia. Access is protected by row-level security: group chat messages and direct messages are only readable by their members, friend groups are private to their members, and your data is only visible to verified students at your own university. If you enable notifications, new-message alerts are delivered through Expo's and Apple's push notification services. Crash reports are processed by <a href="https://sentry.io">Sentry</a>.</p>
 
     <h2>What others can see</h2>
     <p>Your display name, your posts, and the classes a post belongs to are visible to other verified students at your university. Your email address is never shown to other users.</p>
